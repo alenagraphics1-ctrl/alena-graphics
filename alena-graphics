@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alena Graphics | Full-Service Marketing Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#0d0d0d;color:white;}
+.container{width:85%;margin:auto;max-width:1200px;}
+header{position:fixed;width:100%;background:rgba(0,0,0,0.85);padding:20px 0;z-index:1000;}
+nav{display:flex;justify-content:space-between;align-items:center;}
+.logo{font-size:22px;font-weight:600;}
+.logo span{color:#c8a94a;}
+nav ul{list-style:none;display:flex;gap:25px;}
+nav ul li a{color:white;text-decoration:none;font-size:14px;}
+.cta-btn{background:#c8a94a;padding:10px 18px;border-radius:30px;color:black;font-weight:600;}
+.hero{height:100vh;display:flex;align-items:center;text-align:center;background:linear-gradient(to bottom,#0d0d0d,#141414);}
+.hero h1{font-family:'Playfair Display',serif;font-size:60px;margin-bottom:20px;}
+.hero p{color:#bbb;max-width:700px;margin:0 auto 30px;}
+.primary-btn{background:#c8a94a;padding:15px 35px;border-radius:30px;text-decoration:none;color:black;font-weight:600;}
+.section{padding:120px 0;text-align:center;}
+.section h2{font-family:'Playfair Display',serif;font-size:38px;margin-bottom:50px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;}
+.card{background:#1a1a1a;padding:40px;border-radius:15px;}
+.card h3{color:#c8a94a;margin-bottom:15px;}
+.case{background:#1a1a1a;padding:50px;border-radius:15px;text-align:left;}
+.process-step{background:#1a1a1a;padding:30px;border-radius:15px;}
+.testimonial{background:#1a1a1a;padding:40px;border-radius:15px;max-width:800px;margin:auto;}
+footer{padding:40px 0;text-align:center;background:#000;color:#aaa;}
+.whatsapp{position:fixed;bottom:25px;right:25px;background:#25D366;color:white;padding:15px;border-radius:50%;text-decoration:none;}
+input,textarea{padding:15px;border:none;border-radius:10px;background:#1a1a1a;color:white;width:100%;}
+form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:20px;}
+@media(max-width:768px){.hero h1{font-size:38px;}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Alena<span>Graphics</span></div>
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#contact" class="cta-btn">Request Proposal</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>We Build Marketing Systems That Scale Brands.</h1>
+<p>Alena Graphics is a full-service marketing agency helping ambitious brands grow through strategy, branding, paid media, and digital growth infrastructure.</p>
+<a href="#contact" class="primary-btn">Request Custom Proposal</a>
+</div>
+</section>
+
+<section id="services" class="section">
+<div class="container">
+<h2>Full-Service Capabilities</h2>
+<div class="grid">
+<div class="card"><h3>Brand Strategy & Identity</h3><p>Brand positioning, identity systems, and authority-driven design.</p></div>
+<div class="card"><h3>Paid Advertising</h3><p>High-converting Facebook, Instagram & Google ad systems.</p></div>
+<div class="card"><h3>Content & Social Growth</h3><p>Strategic content creation designed to generate leads.</p></div>
+<div class="card"><h3>Web & Funnel Development</h3><p>Conversion-focused websites and sales funnels.</p></div>
+<div class="card"><h3>SEO & Organic Growth</h3><p>Long-term authority building through search visibility.</p></div>
+<div class="card"><h3>Email & Automation</h3><p>Lead nurturing systems that convert traffic into revenue.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Industries We Work With</h2>
+<p>E-commerce • Coaches • Real Estate • Startups • SaaS • Healthcare • Local Businesses • Enterprise Brands</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Case Study</h2>
+<div class="case">
+<h3>Brand Transformation for U.S. E-Commerce Company</h3>
+<p><strong>Challenge:</strong> Low conversions and weak brand identity.</p>
+<p><strong>Solution:</strong> Complete rebrand + paid ads funnel.</p>
+<p><strong>Result:</strong> 3.2x increase in conversions within 90 days.</p>
+</div>
+</div>
+</section>
+
+<section id="process" class="section">
+<div class="container">
+<h2>Our Process</h2>
+<div class="grid">
+<div class="process-step"><h3>1. Strategy</h3><p>Deep market and brand research.</p></div>
+<div class="process-step"><h3>2. Build</h3><p>Design & marketing system development.</p></div>
+<div class="process-step"><h3>3. Scale</h3><p>Launch, optimize & expand revenue streams.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Client Feedback</h2>
+<div class="testimonial">
+<p>"Alena Graphics didn’t just redesign our brand — they built a complete growth system. Our revenue increased dramatically within months."</p>
+<h4>— David M., California</h4>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<div class="container">
+<h2>Request a Custom Proposal</h2>
+<form action="https://formspree.io/f/your-form-id" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="5" placeholder="Tell us about your goals" required></textarea>
+<button type="submit" class="primary-btn">Submit Inquiry</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Alena Graphics — Full-Service Marketing Agency.
+</footer>
+
+<a href="https://wa.me/923000000000" class="whatsapp">💬</a>
+
+</body>
+</html>
